@@ -1,0 +1,3 @@
+0d3e8ee059844fc80b675d365e5a3b1a52b633253fcdb786bd67d1ea643d326b  assets/SECU_JC_Paper.pdf
+9ea2744af2d2321ae7ab576a820dcef305f6216959a3d9c23320b2682621b1a5  assets/figs/FIG_joblevel_lift_test.pdf
+c9d1204f5fb5317598f2d44a5c667026c8310d6dacb78c64e48b252058f6d8fc  assets/figs/FIG_lift_vs_q_main.pdf

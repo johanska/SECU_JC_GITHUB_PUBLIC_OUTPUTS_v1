@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Si usas estos outputs, cita el preprint de Zenodo."
+title: "SECU–JC — Public Outputs (PDF + Figures)"
+authors:
+  - family-names: "Bedoya"
+    given-names: "Johan"
+version: "v1"
+date-released: "2025-12-28"
+license: "CC-BY-4.0"
