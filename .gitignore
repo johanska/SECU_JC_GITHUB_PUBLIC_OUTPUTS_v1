@@ -1,0 +1,16 @@
+# OUTPUTS-ONLY: nunca subir método
+*.tex
+*.py
+*.ipynb
+*.sh
+*.ps1
+runs/
+parts/
+src/
+notebooks/
+code/
+data/
+.env
+*.key
+*.pem
+id_rsa*
