@@ -1,0 +1,35 @@
+name: outputs-only-guard
+on:
+  push:
+  pull_request:
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Block forbidden files (method/code)
+        shell: bash
+        run: |
+          set -euo pipefail
+          bad=$(git ls-files | grep -E '(\.tex$|\.py$|\.ipynb$|\.sh$|\.ps1$|^runs/|^parts/|^src/|^notebooks/|^code/|^data/|\.env$|\.key$|\.pem$|id_rsa)' || true)
+          if [ -n "$bad" ]; then
+            echo "::error::Forbidden files detected in OUTPUTS-ONLY repo:"
+            echo "$bad"
+            exit 1
+          fi
+
+      - name: Allowlist check (optional strict mode)
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Si quieres modo estricto total, descomenta:
+          # allowed='^(\.gitignore|README\.md|LICENSE|CITATION\.cff|SHA256SUMS\.txt|assets/SECU_JC_Paper\.pdf|assets/figs/FIG_lift_vs_q_main\.pdf|assets/figs/FIG_joblevel_lift_test\.pdf)$'
+          # extra=$(git ls-files | grep -Ev "$allowed" || true)
+          # if [ -n "$extra" ]; then
+          #   echo "::error::Unexpected files outside allowlist:"
+          #   echo "$extra"
+          #   exit 1
+          # fi
+          echo "OK"
