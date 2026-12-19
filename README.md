@@ -17,4 +17,7 @@ Este repositorio publica **únicamente resultados finales (outputs)** asociados 
 - Queda expresamente excluida cualquier ingeniería inversa del método no publicado.
 
 ## Referencia
-- Preprint (Zenodo): (añadir DOI aquí cuando lo tengas)
+- Preprint (Zenodo): [10.5281/zenodo.18141882](https://doi.org/10.5281/zenodo.18141882)
+
+## Contacto científico
+- Johan Bedoya — [secu.quan@gmail.com](mailto:secu.quan@gmail.com)
